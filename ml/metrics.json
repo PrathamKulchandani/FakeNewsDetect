@@ -1,0 +1,26 @@
+{
+  "LOGISTIC": {
+    "accuracy": 0.975148081380376,
+    "precision": 0.9705397124675936,
+    "recall": 0.9837553750597229,
+    "f1Score": 0.9771028591766521,
+    "trainingSize": 31061,
+    "testSize": 7766
+  },
+  "DECISION_TREE": {
+    "accuracy": 0.9314962657738862,
+    "precision": 0.9329383886255924,
+    "recall": 0.940516005733397,
+    "f1Score": 0.9367118724720438,
+    "trainingSize": 31061,
+    "testSize": 7766
+  },
+  "RANDOM_FOREST": {
+    "accuracy": 0.9639454030388874,
+    "precision": 0.9656652360515021,
+    "recall": 0.9675107501194458,
+    "f1Score": 0.9665871121718377,
+    "trainingSize": 31061,
+    "testSize": 7766
+  }
+}
